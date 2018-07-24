@@ -10,4 +10,5 @@ Welcome to the go-contracts wiki!
 ### References
 
 - [Building bug-free O-O software: An Introduction to Design by Contract™](https://www.eiffel.com/values/design-by-contract/introduction/)
-- [Correct Blame for Contracts](https://www2.ccs.neu.edu/racket/pubs/popl11-dfff.pdf)
+- [Design by Contract: The Lessons of Ariane](http://se.inf.ethz.ch/~meyer/publications/computer/ariane.pdf)
+- [Applying 'design by contract'](http://cs.uns.edu.ar/%7Edcm/tdp/downloads/Material%20de%20Estudio/Design-by-Contract.pdf) by B. Meyer
